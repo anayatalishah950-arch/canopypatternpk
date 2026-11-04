@@ -1,0 +1,9 @@
+CANOPY PATTERN PK - INTERNATIONAL SEO UPDATE v2
+Prepared: 5 November 2026
+This package is a GitHub-connected Cloudflare Pages source update.
+It updates page titles, meta descriptions, Open Graph descriptions, Twitter card metadata,
+language alternate links for Urdu/English homepages, and long-lived cache headers for static assets.
+It preserves existing pages, images, canonical URLs, redirects, Google verification file and analytics code.
+Deployment: commit these files to the connected GitHub repository; Cloudflare Pages should build/deploy automatically.
+After deployment, verify the production domain, canonical URLs, sitemap, mobile layout and all enquiry links.
+Do not claim Google indexing or ranking until Search Console confirms it.
